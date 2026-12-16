@@ -1,0 +1,22 @@
+
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# Large raw datasets
+dataset/train.csv
+dataset/test.csv
+dataset/holidays_events.csv
+dataset/stores.csv
+dataset/oil.csv
+dataset/transactions.csv
